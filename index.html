@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple responsive website for a cloud hosting assignment.">
+  <title>My Cloud Hosting Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#">Cloud<span>Project</span></a>
+      <a class="nav-link" href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <p class="eyebrow">CLOUD HOSTING ASSIGNMENT</p>
+      <h1>Welcome to<br><span>My First Website</span></h1>
+      <p class="intro">
+        This is a simple static website created with HTML and CSS,
+        ready to be published using GitHub Pages.
+      </p>
+      <a class="button" href="#about">Explore the project</a>
+      <div class="status-card">
+        <span class="status-dot"></span>
+        Static website · Ready to deploy
+      </div>
+    </section>
+
+    <section class="about container" id="about">
+      <div>
+        <p class="eyebrow">ABOUT THIS PROJECT</p>
+        <h2>Simple, clean, and responsive.</h2>
+        <p>
+          This project demonstrates the basics of web hosting.
+          It uses standard HTML and CSS, so it does not require a
+          server or database to run.
+        </p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">01</div>
+        <h3>Built for the web</h3>
+        <p>Designed to work on desktop, tablet, and mobile screens.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">02</div>
+        <h3>Easy to publish</h3>
+        <p>Upload these files to a repository and enable GitHub Pages.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> My Cloud Hosting Project</p>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
